@@ -170,6 +170,12 @@ export const learningRustTheHardWay: { title: string; date: string; lines: React
 		"",
 		<span key="p6">But searching and downloading works, and that's a milestone!</span>,
 		"",
+		<div key="update-sharing" className="border-l-2 border-yellow pl-3">
+			<span className="text-yellow font-bold">Update, December 2026:</span> you can share files now,
+			and soulseek-rs covers the full modern Soulseek protocol. See the note at the top for the
+			rest.
+		</div>,
+		"",
 		<Lightbox
 			key="img-costa"
 			src="/images/posts/learning-rust-the-hard-way/costa_rica.webp"
