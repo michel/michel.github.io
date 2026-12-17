@@ -610,7 +610,15 @@ export default function About() {
 					href: sites.uva,
 				},
 			],
-			children: "For my master's thesis, I researched Intelligent fuzzing of web applications.",
+			children: (
+				<>
+					For my master's thesis, I researched{" "}
+					<Ext href="/intelligent_fuzzing_of_web-applications-michel_de_graaf-v1.0.pdf">
+						Intelligent fuzzing of web applications
+					</Ext>
+					.
+				</>
+			),
 		}).map((line, i) => (
 			<div key={`uva-${i}`} className="ml-8">
 				{line}
